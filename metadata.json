@@ -1,0 +1,6 @@
+{
+  "name": "Learnwell",
+  "description": "Structured online courses, interactive lessons, quizzes, and verified certificates for software engineering, design, data science, and cloud architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
